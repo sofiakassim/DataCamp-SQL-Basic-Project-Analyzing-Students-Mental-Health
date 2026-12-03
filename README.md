@@ -68,11 +68,11 @@ LIMIT 9;
 7     2       39.0         8.28        37.08       77.67
 8     1       95.0         7.48        38.11       72.80
 ```
-#Personal Summary
--Getting in tune with the order of sql query SELECT, FROM, WHERE, GROUP BY, ORDER BY, LIMIT.
--Using Aggregate functions like AVG and COUNT.
--Using Alias.
--Using GROUP BY since there are aggregate functions.
--Filtering for international students.
--Sorting the entries in descending order and adding LIMIT for only 9 ENTRIES.
--Running code multiple times to fix issues with misspelling and function.
+# Personal Summary
+1. Getting in tune with the order of sql query SELECT, FROM, WHERE, GROUP BY, ORDER BY, LIMIT.
+2. Using Aggregate functions like AVG and COUNT.
+3. Using Alias.
+4. Using GROUP BY since there are aggregate functions.
+5. Filtering for international students.
+6. Sorting the entries in descending order and adding LIMIT for only 9 ENTRIES.
+7. Running code multiple times to fix issues with misspelling and function.
