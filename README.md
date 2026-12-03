@@ -17,9 +17,10 @@ Here is a data description of the columns you may find helpful.
 | `tosc`          | Total score of social connectedness (SCS test)   |
 | `toas`          | Total score of acculturative stress (ASISS test) |
 
+``` sql
 -- Run this code to view the data in students
 SELECT * 
-FROM students;
+FROM students;```
 ,inter_dom,region,gender,academic,age,age_cate,stay,stay_cate,japanese,japanese_cate,english,english_cate,intimate,religion,suicide,dep,deptype,todep,depsev,tosc,apd,ahome,aph,afear,acs,aguilt,amiscell,toas,partner,friends,parents,relative,profess,phone,doctor,reli,alone,others,internet,partner_bi,friends_bi,parents_bi,relative_bi,professional_bi,phone_bi,doctor_bi,religion_bi,alone_bi,others_bi,internet_bi
 0,Inter,SEA,Male,Grad,24.0,4.0,5.0,Long,3.0,Average,5.0,High,,Yes,No,No,No,0.0,Min,34.0,23.0,9.0,11.0,8.0,11.0,2.0,27.0,91.0,5.0,5.0,6.0,3.0,2.0,1.0,4.0,1.0,3.0,4.0,NaN,Yes,Yes,Yes,No,No,No,No,No,No,No,No
 1,Inter,SEA,Male,Grad,28.0,5.0,1.0,Short,4.0,High,4.0,High,,No,No,No,No,2.0,Min,48.0,8.0,7.0,5.0,4.0,3.0,2.0,10.0,39.0,7.0,7.0,7.0,4.0,4.0,4.0,4.0,1.0,1.0,1.0,NaN,Yes,Yes,Yes,No,No,No,No,No,No,No,No
@@ -33,6 +34,7 @@ FROM students;
 284,,,,,NaN,NaN,NaN,,NaN,,NaN,,,,,,,NaN,,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,61,207,,,,,,,,,
 285,,,,,NaN,NaN,NaN,,NaN,,NaN,,,,,,,NaN,,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,30,238,,,,,,,,,
 
+```sql
 -- Start coding here...
 SELECT                      stay,
      ROUND(COUNT(*),2)   AS count_int,
@@ -44,7 +46,7 @@ FROM students
 GROUP BY stay
 ORDER BY stay DESC
 LIMIT 9;
-
+```
 ,stay,count_int,average_phq,average_scs,average_as
 0,10,1.0,13.00,32.00,50.00
 1,8,1.0,10.00,44.00,65.00
